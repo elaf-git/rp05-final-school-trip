@@ -1,6 +1,8 @@
 # School Trip Seat Booking
 
-Write one sentence here that describes your product.
+## About
+
+School Trip Seat Booking helps students book a seat on the school trip bus, and it helps the trip organiser see who has a seat, who is on the waiting list and whose booking still needs parent consent.
 
 How to use it:
 
