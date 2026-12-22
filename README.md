@@ -2,7 +2,13 @@
 
 Write one sentence here that describes your product.
 
-How to use it:
+## How to use it
+
+1. Open the trip page and press Book at least 3 days before the trip.
+
+2. If you get a seat, ask your parent to give consent within 48 hours, or your booking is cancelled.
+
+3. Check your status: confirmed, held, waiting list or closed.
 
 ## How to add a change
 
