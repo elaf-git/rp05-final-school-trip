@@ -12,4 +12,14 @@ How to use it:
 
 3. Ask a teammate to review and approve it. A teammate merges it into main, never the author.
 
-Team:
+## Team
+
+Team name: Off By One
+
+Hala Al Ali: Product Owner
+
+Dima Balahmar: Software Developer
+
+Elaf Alqahtani: QA Tester
+
+Fatimah Alabadi: QA Engineer
