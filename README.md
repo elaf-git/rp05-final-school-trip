@@ -1,24 +1,16 @@
 # School Trip Seat Booking
 
-Write one sentence here that describes your product.
+## About
 
-### How to Book a Seat
+School Trip Seat Booking helps students book a seat on the school trip bus, and it helps the trip organiser see who has a seat, who is on the waiting list and whose booking still needs parent consent.
 
-1. Open the school trip booking system.
-2. Enter your student information and select the desired trip.
-3. Click **Book a Seat** to request a seat.
-4. If a seat is available, your booking will be held temporarily.
-5. Ask your parent or guardian to give consent within 48 hours. Otherwise, your booking will be cancelled.
-6. Check your booking status to confirm your reservation.
+## How to use it
 
-### How to Join the Waiting List
+1. Open the trip page and press Book at least 3 days before the trip. If the bus is full, you join the waiting list.
 
-1. Open the school trip booking system.
-2. Select the desired trip.
-3. If all seats are full, click **Join Waiting List**.
-4. Your name will be added to the waiting list.
-5. Check your status regularly. If a seat becomes available, follow the instructions to confirm your booking.
-   .
+2. If you get a seat, ask your parent to give consent within 48 hours, or your booking is cancelled.
+
+3. Check your status: confirmed, held, waiting list or closed.
 
 ## How to add a change
 
