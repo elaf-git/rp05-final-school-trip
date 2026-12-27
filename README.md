@@ -21,6 +21,7 @@ School Trip Seat Booking helps students book a seat on the school trip bus, and 
 3. Ask a teammate to review and approve it. A teammate merges it into main, never the author.
 
 ## Team
+Team name: Off By One
 
 Hala Al Ali: Product Owner (GitHub: 3srrrHala)
 
