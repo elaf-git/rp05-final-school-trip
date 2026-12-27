@@ -22,12 +22,10 @@ School Trip Seat Booking helps students book a seat on the school trip bus, and 
 
 ## Team
 
-Team name: Off By One
+Hala Al Ali: Product Owner (GitHub: 3srrrHala)
 
-Hala Al Ali: Product Owner
+Dima Balahmar: Software Developer (GitHub: dee7254)
 
-Dima Balahmar: Software Developer
+Elaf Alqahtani: QA Tester (GitHub: elaf-git)
 
-Elaf Alqahtani: QA Tester
-
-Fatimah Alabadi: QA Engineer
+Fatimah Alabadi: QA Engineer (GitHub: IWKYe12340000-lang)
