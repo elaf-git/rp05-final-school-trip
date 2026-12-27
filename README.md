@@ -21,13 +21,12 @@ School Trip Seat Booking helps students book a seat on the school trip bus, and 
 3. Ask a teammate to review and approve it. A teammate merges it into main, never the author.
 
 ## Team
-
 Team name: Off By One
 
-Hala Al Ali: Product Owner
+Hala Al Ali: Product Owner (GitHub: 3srrrHala)
 
-Dima Balahmar: Software Developer
+Dima Balahmar: Software Developer (GitHub: dee7254)
 
-Elaf Alqahtani: QA Tester
+Elaf Alqahtani: QA Tester (GitHub: elaf-git)
 
-Fatimah Alabadi: QA Engineer
+Fatimah Alabadi: QA Engineer (GitHub: IWKYe12340000-lang)
